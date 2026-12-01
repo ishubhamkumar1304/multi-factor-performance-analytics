@@ -1,0 +1,13 @@
+{
+  "input_rows": 14,
+  "valid_readings": 12,
+  "discarded_rows": 2,
+  "alert_readings": 4,
+  "critical_readings": 2,
+  "thresholds": {
+    "cpu_pct": 80,
+    "memory_pct": 85,
+    "latency_ms": 250,
+    "error_pct": 5
+  }
+}

@@ -1,0 +1,13 @@
+timestamp,service,cpu_pct,memory_pct,latency_ms,error_pct,cpu_pct_breach,memory_pct_breach,latency_ms_breach,error_pct_breach,breach_count,status,hour
+2026-11-20 09:00:00+00:00,api,42,52,130,0.4,False,False,False,False,0,Normal,2026-11-20 09:00:00+00:00
+2026-11-20 09:00:00+00:00,worker,55,62,145,0.5,False,False,False,False,0,Normal,2026-11-20 09:00:00+00:00
+2026-11-20 09:30:00+00:00,api,81,65,180,1.0,True,False,False,False,1,Warning,2026-11-20 09:00:00+00:00
+2026-11-20 09:30:00+00:00,worker,60,72,190,0.9,False,False,False,False,0,Normal,2026-11-20 09:00:00+00:00
+2026-11-20 10:00:00+00:00,api,88,90,300,6.2,True,True,True,True,4,Critical,2026-11-20 10:00:00+00:00
+2026-11-20 10:00:00+00:00,worker,72,86,230,2.2,False,True,False,False,1,Warning,2026-11-20 10:00:00+00:00
+2026-11-20 10:30:00+00:00,api,75,82,210,1.4,False,False,False,False,0,Normal,2026-11-20 10:00:00+00:00
+2026-11-20 10:30:00+00:00,worker,83,89,280,5.5,True,True,True,True,4,Critical,2026-11-20 10:00:00+00:00
+2026-11-20 11:00:00+00:00,api,59,70,178,0.6,False,False,False,False,0,Normal,2026-11-20 11:00:00+00:00
+2026-11-20 11:00:00+00:00,worker,65,76,197,0.8,False,False,False,False,0,Normal,2026-11-20 11:00:00+00:00
+2026-11-20 11:30:00+00:00,api,50,61,140,0.3,False,False,False,False,0,Normal,2026-11-20 11:00:00+00:00
+2026-11-20 11:30:00+00:00,worker,58,68,155,0.5,False,False,False,False,0,Normal,2026-11-20 11:00:00+00:00
